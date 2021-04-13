@@ -2,11 +2,12 @@
 
 
 **TABLE OF CONTENT** 
-    Mouse
-    Wacom
-    Keyboard
-    Steam controller
-    Razor
+
+* Mouse
+* Wacom
+* Keyboard
+* Steam controller
+* Razor
 
 - - -
 
