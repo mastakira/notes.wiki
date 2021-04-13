@@ -1,5 +1,3 @@
-\..|..|..|..|..|..|..|..|..|..|..|..|..|..|..|..|..|..|..|..|..|..|..|..|..|../
-
 **TABLE OF CONTENT**
 
 * Audio
@@ -18,7 +16,7 @@
 
 ## A U D I O 
 
-You'll need to configure alsa but pulseaudio is the way to go if you want kde connect, steam link etc. So after installing both alsa and pulseaudio start configure pulseaudio, asuming the audio in and out works properly.
+You'll need to configure alsa but pulseaudio is the way to go if you want kde to connect, steam link, etc. So after installing both alsa and pulseaudio start configure pulseaudio, assuming the audio in and out works properly.
 
 
 ---
@@ -291,12 +289,18 @@ Restart pulseaudio
 	$ pactl load-module module-loopback latency_msec=1 source=3 sink=0 &
 
 
+---
+
 ### GLAVA
 
 	$ glava -> OpenGL audio spectrum visualizer
 	$ glava --copy-config -> Copy its default configuration files to your home glava
+
 	$ glava --desktop -> Embed audio spectrum on desktop background 
-	$ glava --desktop --entry=mycustomconfig.glsl <- Run specific configuration 
+	$ glava --desktop --entry=mycustomconfig.glsl <- Run specific 
+
+configuration 
+
 	$ glava --desktop --force-mod=circle <- nstance that uses the circle visualizer 
 
 
@@ -344,4 +348,3 @@ I will close this since I assume this should answer your question, but if you wo
 	#request setgeometry #specify the size of the GLava embedded window, as well as its X and Y offset, so you can set it on the monitor you desire
 	#request setgeometry 0 0 1920 1080
 
-/"|""|""|""|""|""|""|""|""|""|""|""|""|""|""|""|""|""|""|""|""\
