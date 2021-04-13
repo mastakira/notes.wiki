@@ -1,4 +1,4 @@
-\..|..|..|..|..|..|..|..|..|..|..|..|..|..|..|..|..|..|..|..|..|..|..|..|..|..|..|../
+\..|..|..|..|..|..|..|..|..|..|..|..|..|..|..|..|..|..|..|..|..|..|..|..|..|../
 
 **TABLE OF CONTENT**
 
@@ -19,6 +19,7 @@
 ## A U D I O 
 
 You'll need to configure alsa but pulseaudio is the way to go if you want kde connect, steam link etc. So after installing both alsa and pulseaudio start configure pulseaudio, asuming the audio in and out works properly.
+
 
 ---
 
@@ -47,6 +48,8 @@ Depricated
 	$ aplay -L | grep :CARD
 
 
+---
+
 ### AUDIO / MIC / AUX IN
 
 **TEST**
@@ -61,9 +64,9 @@ Depricated
 	$ amixer set Master 5%+ -> Increse volume
 	$ amixer set Master 5%- -> Decrease volume
 
-**PROBLEM SOLWING**
+**PROBLEM SOLVING**
 
-  First check that all dependencies are installed. There might be a premission problem. 
+First, check that all dependencies are installed. There might be a permission problem. 
 
 	$ sudo chown -R $USER $HOME
 
@@ -71,14 +74,16 @@ Depricated
   /etc/pulse/default.pa
 
 ---
+
+
 ### P U L S E A U D I O 
 
-Will take exlusive control over your sound 
+Will take exclusive control over your sound 
 [https://www.freedesktop.org/wiki/Software/PulseAudio/Documentation/User/Modules/](https://www.freedesktop.org/wiki/Software/PulseAudio/Documentation/User/Modules/)
 
 **Installation**
 
-  CLI tool 
+CLI tool 
 
 	$ pacman -S pamixer 
 
@@ -100,13 +105,12 @@ Will take exlusive control over your sound
 
 ---
 
+
 #### N E T W O R K
 
 [ Arch Wki / Pulse Audio ](https://wiki.archlinux.org/index.php/PulseAudio/Examples#PulseAudio_over_network)
 
 	$ load-module module-native-protocol-tcp
-
-
 
 
 
@@ -116,7 +120,8 @@ Will take exlusive control over your sound
 
 
 **Recording**
-https://ro-che.info/articles/2017-07-21-record-audio-linux
+[ ro-che / record-audio-linux ](https://ro-che.info/articles/2017-07-21-record-audio-linux)
+
 
 **Setup**
 The GUI paprefs tried to combine one HDMI with one analog output, instead of both hdmi. So I had to edit the file as described by Léo Léopold Hertz 준영
