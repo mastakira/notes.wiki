@@ -1,3 +1,1 @@
-# Notes
-
-I'll leave a few pages from my notebook here. 
+###### Notes from a baby arch penguin 
